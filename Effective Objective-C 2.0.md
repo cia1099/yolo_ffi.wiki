@@ -1,5 +1,3 @@
-Effective Objective-C 2.0
----
 ISBN: 978-986-276-9720
 
 ### 1. 理解runtime
